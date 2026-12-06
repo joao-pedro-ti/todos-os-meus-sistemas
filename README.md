@@ -6,4 +6,4 @@ No caso dos sites desenvolvidos com Python, precisam da instalação do Flask pa
 
 Em seguida, é só percorrer o diretório de onde está cada sistema no seu dispositivo e, quando identificado, digitar:
 
-**python <nome-do-arquivo>.py**
+**python nome-do-arquivo.py**
