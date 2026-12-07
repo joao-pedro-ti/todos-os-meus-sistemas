@@ -28,4 +28,4 @@ Os sistemas embarcados foram desenvolvidos de forma simulada, não interagem rea
 
 **Sobre os demais tipos de sistemas:**
 
-No que tange aos demais, podem ser executados diretamente por um aplicativo de IDE, como o VS Code.
+No que tange aos demais, podem ser executados diretamente por um aplicativo de IDE, como o VS Code, onde no VS Code você precisa apenas de instalar as extensões necessárias para executar e manusear cada sistema.
